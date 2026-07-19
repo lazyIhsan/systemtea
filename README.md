@@ -33,7 +33,7 @@ you the container. systemtea sits at the intersection.
 - Go
 - [Bubble Tea](https://github.com/charmbracelet/bubbletea) — TUI framework
 - [go-systemd](https://github.com/coreos/go-systemd) — systemd D-Bus bindings
-- [podman/v4 bindings](https://github.com/containers/podman) — container stats/logs
+- Podman REST API over its Unix socket (via stdlib `net/http`) — container stats/logs
 
 ## Installation
 
